@@ -103,7 +103,7 @@ pdf.set_font("Helvetica", "B", 10)
 pdf.cell(0, 6, "Live endpoints")
 pdf.ln(6)
 pdf.set_font("Helvetica", "", 10)
-pdf.multi_cell(0, 6, "Local dev : http://localhost:5174/\nProduction (Vercel) : https://coca-sensory.vercel.app\nMirror : https://coca-sensory-3yh4wxwil-kushik12debnath-bits-projects.vercel.app\nGitHub : https://github.com/kushik12debnath-bit/Openv1_blind_test\nDesktop copy : C:\\Users\\Kaushik\\Desktop\\Openv1_blind test\\\nSource repo : C:\\Users\\Kaushik\\coca-sensory\\")
+pdf.multi_cell(0, 6, "Local dev : http://localhost:5174/\nProduction (Vercel) : https://coca-sensory.vercel.app\nMirror : https://coca-sensory-3yh4wxwil-kushik12debnath-bits-projects.vercel.app\nGitHub : https://github.com/Ziprion-Tech/Openv1_blind_test\nDesktop copy : C:\\Users\\Kaushik\\Desktop\\Openv1_blind test\\\nSource repo : C:\\Users\\Kaushik\\coca-sensory\\")
 pdf.ln(2)
 pdf.set_font("Helvetica", "B", 10)
 pdf.cell(0, 6, "Demo credentials (role-wise)")
@@ -190,7 +190,7 @@ pdf.h2("5.1 Connection pipeline")
 pdf.bullets([
     "Local source C:\\Users\\Kaushik\\coca-sensory --npm run dev--> http://localhost:5174 (HMR, verified).",
     "Local source --npm run build (tsc -b + vite, 2913 modules, ~5s)--> dist/ (git-ignored).",
-    "Local source --git init/add/commit--> GitHub kushik12debnath-bit/Openv1_blind_test, branch main (public).",
+    "Local source --git init/add/commit--> GitHub Ziprion-Tech/Openv1_blind_test, branch main (public).",
     "Local source --robocopy (excl. node_modules/.git/dist)--> Desktop Openv1_blind test (needs npm install to run).",
     "Local source --vercel --prod --yes--> Vercel project coca-sensory --> https://coca-sensory.vercel.app (READY).",
     "Vercel build mirrors local: npm install (148 pkgs) + npm run build on 2-core/8GB iad1 runner.",
