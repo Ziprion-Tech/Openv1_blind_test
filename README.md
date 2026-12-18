@@ -27,3 +27,10 @@ Import the GitHub repo in Vercel with Framework `Vite`, build `npm run build`, o
 ## Stack
 
 React 19 + TypeScript + Tailwind 3 + Recharts + Framer Motion + Lucide. Charts use `<ResponsiveContainer width="100%" height={320}>` with fixed-height parents.
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
